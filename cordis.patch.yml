@@ -1,0 +1,22 @@
+# dsh-moyu-video bundle layer — 插入摸鱼背景视频插件。
+# 该层由 `dsh plugin --profile web add <path>` 在安装时自动并入 dsh.profile.bundles。
+# id 为插件实例名，name 为可解析的包名；config 为默认配置（运行时被浏览器 localStorage 覆盖）。
+- insert:
+    - id: moyu-video
+      name: dsh-moyu-video
+      config:
+        configVersion: 2
+        draftSource:
+          type: url
+          url: ''
+          localId: ''
+          localName: ''
+        appliedSource: null
+        playback:
+          muted: false
+          volume: 1
+          rate: 1
+          currentTime: 0
+        playKey:
+          key: F8
+          code: F8
